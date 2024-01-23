@@ -4,7 +4,7 @@ Before using the Hard Disk / Compact Flash card you will need to format it using
 
 - With the machine turned off, connect the 1MHz and Tube interfaces between the BBC and WinchesterPro and then switch it back on.
 - Check you have an ADFS 1.33 ROM fitted to your machine or loaded in SRAM / Flash
-- Make sure you can load the HDINIT tool from Disc, Econet, [SerialFS](https://github.com/gfoot/serialfs) etc
+- Make sure you can load the [HDInit tool](https://mdfs.net/Info/Comp/BBC/IDE/HDInit) from Disc, Econet, [SerialFS](https://github.com/gfoot/serialfs) etc
 - Disable the Second Processor by entering `*FX 151,230,14` and then **CTRL** + **BREAK**
 
 ### Using HDINIT
