@@ -4,7 +4,7 @@ If you wish to use the disc with a Level 3 Econet Fileserver you will need to *W
 
 - A [formatted](https://github.com/marrold/BBCWinchesterPro/wiki/Formatting-the-Hard-Disk) ADFS disc drive
 - Check you have an ADFS 1.33 ROM fitted to your machine or loaded in SRAM / Flash
-- Make sure you can load the WFSINIT tool from Disc, Econet, [SerialFS](https://github.com/gfoot/serialfs) etc
+- Make sure you can load the [WFSInit Tool](https://stardot.org.uk/forums/viewtopic.php?p=411297#p411297) from Disc, Econet, [SerialFS](https://github.com/gfoot/serialfs) etc
 - Copy the Level 3 File Server files over to the Disc and reserve extra space if required.
 - Enable the Second Processor by entering `*FX 151,230,1` and then **CTRL** + **BREAK**
 
